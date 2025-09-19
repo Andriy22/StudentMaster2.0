@@ -62,6 +62,11 @@ export class AdminUsersComponent implements OnInit, AfterViewInit {
   }
 
   ngOnInit() {
+    this.dataSource.filterPredicate = (data: UserInfoModel, filter: string) => {
+      const searchTerm = filter.trim().toLowerCase();
+      return data.fullName.toLowerCase().includes(searchTerm) ||
+             data.email.toLowerCase().includes(searchTerm);
+    };
     this.fetchUsers('Admin');
     this.fetchRoles();
   }

@@ -28,6 +28,19 @@
     "range_page_label_1": "no record",
     "range_page_label_2": "{{startIndex}} - {{endIndex}} of {{length}}"
   },
+  "settings": {
+    "theme": {
+      "title": "Theme",
+      "description": "Choose the theme for the application",
+      "light": "Light",
+      "dark": "Dark",
+      "auto": "Auto"
+    },
+    "language": {
+      "title": "Language",
+      "description": "Choose the interface language"
+    }
+  },
   "profile": "Профіль",
   "edit_profile": "Редагувати профіль",
   "logout": "Вийти",
